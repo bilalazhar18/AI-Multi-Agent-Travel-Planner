@@ -18,7 +18,7 @@ Four agents work together in LangGraph to gather flight and hotel information, d
 - LangGraph
 - LangChain Core
 - Groq
-- Llama 3.3 70B
+- GPT-OSS 120B
 - MySQL with PyMySQL
 - Streamlit
 - Tavily API
@@ -68,6 +68,8 @@ DATABASE_URL=mysql://USERNAME:PASSWORD@localhost:3306/travel_planner
 ```
 
 If your local Laragon MySQL server uses `root` with an empty password, set `DATABASE_URL=mysql://root:@localhost:3306/travel_planner`. Keep `.env` local so your credentials stay out of Git.
+
+The app uses `openai/gpt-oss-120b` by default. To use a different model available to your Groq project, set `GROQ_MODEL` in `.env`.
 
 ## Step 6. Get API keys
 
